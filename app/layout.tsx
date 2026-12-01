@@ -4,7 +4,6 @@ import { Inter } from 'next/font/google';
 import './globals.css';
 import Navbar from '@/components/layout/Navbar';
 import Footer from '@/components/layout/Footer';
-import { ThemeToggle } from '@/components/layout/ThemeToggle';
 import { Toaster } from '@/components/ui/sonner';
 import LoadingAnimation from '@/components/common/LoadingAnimation';
 
@@ -30,7 +29,6 @@ export default function RootLayout({
 					{children}
 				</main>
 				<Footer />
-				<ThemeToggle />
 				<Toaster position="bottom-right" />
 			</body>
 		</html>
