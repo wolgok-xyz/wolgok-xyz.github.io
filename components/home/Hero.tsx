@@ -42,7 +42,7 @@ export default function Hero() {
           variants={item}
           className="text-3xl md:text-4xl lg:text-5xl font-bold mb-6 tracking-tight"
         >
-          Wolgok.<span className="text-red-500">X</span><span className="text-green-500">Y</span><span className="text-blue-500">Z</span>: Toward Embodied AGI
+          Embodied <span className="text-red-500">A</span><span className="text-green-500">G</span><span className="text-blue-500">I</span> Research Group
         </motion.h1>
         <motion.h2
           variants={item}

@@ -50,7 +50,7 @@ export default function Navbar() {
               href="/"
               className="text-xl md:text-2xl font-bold text-primary"
             >
-              Wolgok.<span className="text-red-500">X</span><span className="text-green-500">Y</span><span className="text-blue-500">Z</span>
+              E-<span className="text-red-500">A</span><span className="text-green-500">G</span><span className="text-blue-500">I</span>
             </Link>
           </div>
 
