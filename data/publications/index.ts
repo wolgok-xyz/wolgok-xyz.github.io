@@ -2111,5 +2111,55 @@ export const publicationsData: Publication[] = [
     venue: "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
     year: 2012,
     links: [{ label: "Paper", url: "https://doi.org/10.1109/iros.2012.6385796" }]
+  },
+  {
+    id: 256,
+    title: "Single Image Reflection Removal with Physically-Based Training Images",
+    authors: "Soomin Kim, Yuchi Huo, Sung-Eui Yoon",
+    venue: "IEEE/CVF Conference on Computer Vision and Pattern Recognition (CVPR), pp. 5163–5172",
+    year: 2020,
+    note: "Oral presentation",
+    links: [{ label: "Paper", url: "https://doi.org/10.1109/cvpr42600.2020.00521" }, { label: "Project", url: "https://sgvr.kaist.ac.kr/~smkim/Reflection_removal_rendering/" }, { label: "Code", url: "https://github.com/sookim813/Reflection_removal_rendering" }]
+  },
+  {
+    id: 257,
+    title: "Coarse-to-Fine Clothing Image Generation with Progressively Constructed Conditional GAN",
+    authors: "Youngki Kwon, Soomin Kim, Donggeun Yoo, Sung-Eui Yoon",
+    venue: "International Conference on Computer Vision Theory and Applications (VISAPP), pp. 83–90",
+    year: 2019,
+    links: [{ label: "Paper", url: "https://doi.org/10.5220/0007306900830090" }, { label: "PDF", url: "https://sgvr.kaist.ac.kr/~smkim/papers/VISAPP2019/VISAPP2019_conference_ver.pdf" }]
+  },
+  {
+    id: 258,
+    title: "Image Completion with Intrinsic Reflectance Guidance",
+    authors: "Soomin Kim, Taeyoung Kim, Min H. Kim, Sung-Eui Yoon",
+    venue: "British Machine Vision Conference (BMVC)",
+    year: 2017,
+    links: [{ label: "Paper", url: "https://doi.org/10.5244/c.31.75" }, { label: "Project", url: "https://sgvr.kaist.ac.kr/~smkim/reflectance_imgcompl/" }, { label: "Code", url: "https://github.com/sookim813/ReflectanceCompletion" }]
+  },
+  {
+    id: 259,
+    title: "SURE-based À-trous Wavelet Filter for Interactive Monte Carlo Rendering",
+    authors: "Soomin Kim, Bochang Moon, Sung-Eui Yoon",
+    venue: "Journal of KIISE, 43(8), pp. 835–840",
+    year: 2016,
+    domestic: true,
+    links: [{ label: "Paper", url: "https://doi.org/10.5626/jok.2016.43.8.835" }]
+  },
+  {
+    id: 261,
+    title: "P-RPF: Pixel-based Random Parameter Filtering for Monte Carlo Rendering",
+    authors: "Hyosub Park, Bochang Moon, Soomin Kim, Sung-Eui Yoon",
+    venue: "International Conference on Computer-Aided Design and Computer Graphics (CAD/Graphics), pp. 123–130",
+    year: 2013,
+    links: [{ label: "Paper", url: "https://doi.org/10.1109/cadgraphics.2013.24" }, { label: "Project", url: "https://sglab.kaist.ac.kr/prpf/" }]
+  },
+  {
+    id: 262,
+    title: "Optical Imaging Techniques for the Study of Malaria",
+    authors: "Sangyeon Cho, Soomin Kim, Youngchan Kim, YongKeun Park",
+    venue: "Trends in Biotechnology, 30(2), pp. 71–79",
+    year: 2012,
+    links: [{ label: "Paper", url: "https://doi.org/10.1016/j.tibtech.2011.08.004" }]
   }
 ];
