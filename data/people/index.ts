@@ -88,7 +88,8 @@ export const peopleData: Person[] = [
       'Image Understanding and Processing',
       'Sentence and Language Hierarchy Understanding'
     ],
-    image: '/images/people/smkim.jpg'
+    image: '/images/people/smkim.jpg',
+    homepage: 'https://sookim813.github.io'
   },
   {
     id: 7,
