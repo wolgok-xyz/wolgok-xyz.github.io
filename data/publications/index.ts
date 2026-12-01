@@ -1924,7 +1924,7 @@ export const publicationsData: Publication[] = [
     id: 233,
     title: "An Automated Robotic System for Nasopharyngeal Sampling Toward Safe and Repeated Operation",
     authors: "Suhun Jung, Hongjun Cho, Yonghwan Moon, Keri Kim, Jeongryul Kim",
-    venue: "Robotics and Autonomous Systems, 202, 105696",
+    venue: "Robotics and Autonomous Systems (RAS), 202, 105696",
     year: 2026,
     links: [{ label: "Paper", url: "https://doi.org/10.1016/j.robot.2026.105696" }]
   },
