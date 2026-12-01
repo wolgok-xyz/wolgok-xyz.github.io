@@ -3,7 +3,7 @@
 import { motion } from 'framer-motion';
 import Image from 'next/image';
 import Link from 'next/link';
-import { GraduationCap, Lightbulb, Building, Trophy, Globe, Youtube } from 'lucide-react';
+import { GraduationCap, Lightbulb, Building, Trophy, Sparkles, Globe, Youtube } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { peopleData, type Person } from '@/data/people';
 
@@ -98,6 +98,21 @@ function PeopleCard({ item, index }: PeopleCardProps) {
                 </div>
               )}
               
+              {/* Research Highlights */}
+              {item.researchHighlights && item.researchHighlights.length > 0 && (
+                <div>
+                  <h4 className="font-medium text-muted-foreground mb-2 flex items-center">
+                    <Sparkles className="w-4 h-4 mr-2 flex-shrink-0" />
+                    Research Highlights
+                  </h4>
+                  <ul className="space-y-1 list-disc list-inside ml-1 text-muted-foreground">
+                    {item.researchHighlights.map((highlight, i) => (
+                      <li key={i}>{highlight}</li>
+                    ))}
+                  </ul>
+                </div>
+              )}
+
               {/* Achievements */}
               {item.achievements && item.achievements.length > 0 && (
                 <div>

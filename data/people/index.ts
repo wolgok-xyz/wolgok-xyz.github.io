@@ -5,7 +5,8 @@ export interface Person {
   education: string;
   research: string;
   work: string[];
-  achievements: string[];
+  achievements?: string[];
+  researchHighlights?: string[];
   image: string;
   homepage?: string;
   youtube?: string;
@@ -40,7 +41,7 @@ export const peopleData: Person[] = [
     education: 'Ph.D. in Control and Instrumentation, Seoul National University, 1996',
     research: 'World Foundation Model',
     work: ['KIST Embodied AGI Research Group, 1997 - Present', 'Postdoctoral Researcher, University of Southern California, 1996 - 1997'],
-    achievements: [
+    researchHighlights: [
       'Deep Learning-based 3D Human and Environment Modeling',
       'UPnP based Robot Middleware'
     ],
@@ -55,7 +56,7 @@ export const peopleData: Person[] = [
     education: 'Ph.D. Mechanical Engineering, Carnegie Mellon University, 2013',
     research: 'Human-Robot Interaction',
     work: ['KIST Embodied AGI Research Group, 2015 - Present', 'Postdoctoral Researcher, Massachusetts Institute of Technology, 2014'],
-    achievements: [
+    researchHighlights: [
       'Human Interactive Physical Agent',
       'Music AI and humanoid robot Moffett'
     ],
@@ -69,7 +70,7 @@ export const peopleData: Person[] = [
     education: 'Ph.D. Mechanical Engineering, Seoul National University, 2015',
     research: 'Autonomous Manipulation, Vision-Language-Action Model',
     work: ['KIST Embodied AGI Research Group, 2021 - Present', 'Postdoctoral Researcher, KIST 2018 - 2021', 'Samsung Electronics, 2015 - 2018'],
-    achievements: [
+    researchHighlights: [
       'Surgical Robot System',
       'Robot Gripper Development'
     ],
@@ -84,7 +85,7 @@ export const peopleData: Person[] = [
     education: 'Ph.D. School of Computing, Korea Advanced Institute of Science and Technology, 2021',
     research: 'Vision-Language-Action Model',
     work: ['KIST Embodied AGI Research Group, 2021 - Present'],
-    achievements: [
+    researchHighlights: [
       'Image Understanding and Processing',
       'Sentence and Language Hierarchy Understanding'
     ],
@@ -94,11 +95,11 @@ export const peopleData: Person[] = [
   {
     id: 7,
     name: 'Dr. Tackgeun You',
-    degree: 'Researcher',
+    degree: 'Senior Researcher',
     education: 'Ph.D in Computer Science and Engineering, Pohang University of Science and Technology, 2024',
     research: 'Spatial Intelligence, Generative Models, Neural Architecture',
     work: ['KIST Embodied AGI Research Group, 2024 - Present', 'Kakao Brain, 2021 - 2022'],
-    achievements: [
+    researchHighlights: [
       'Autoregressive Generative Models'
     ],
     image: '/images/people/you.jpg',
