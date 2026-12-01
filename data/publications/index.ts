@@ -12,7 +12,8 @@ export interface Publication {
   links: PublicationLink[];
   abstract?: string;
   videoId?: string;
-  domestic?: boolean; // Korean domestic venue; excluded from the homepage "New" badge
+  domestic?: boolean; // Korean domestic venue; excluded from the homepage latest list
+  note?: string; // Short remark shown under the entry (e.g. corresponding author, award)
 }
 
 // Imported from https://erilab.xyz/publications/ (newest first), followed by MEIN lab selected publications.
@@ -1916,5 +1917,199 @@ export const publicationsData: Publication[] = [
     venue: "IEEE Transactions on Robotics",
     year: 2012,
     links: [{ label: "Paper", url: "https://ieeexplore.ieee.org/document/5999728/" }]
+  },
+
+  // Dr. Jeongryul Kim's publications (journals, then international conferences).
+  {
+    id: 233,
+    title: "An Automated Robotic System for Nasopharyngeal Sampling Toward Safe and Repeated Operation",
+    authors: "Suhun Jung, Hongjun Cho, Yonghwan Moon, Keri Kim, Jeongryul Kim",
+    venue: "Robotics and Autonomous Systems, 202, 105696",
+    year: 2026,
+    links: [{ label: "Paper", url: "https://doi.org/10.1016/j.robot.2026.105696" }]
+  },
+  {
+    id: 234,
+    title: "Robotic Automation of Nasopharyngeal Swab Collection With Non-Contact Posture Adaptation",
+    authors: "Yonghwan Moon, Keri Kim, Jeongryul Kim",
+    venue: "IEEE Access, 14, pp. 39323–39336",
+    year: 2026,
+    links: [{ label: "Paper", url: "https://doi.org/10.1109/access.2026.3672161" }]
+  },
+  {
+    id: 235,
+    title: "Variable Stiffness Gripper for Fast and Safe Human–Robot Object Handover",
+    authors: "Hongjun Cho, Jeongryul Kim, Yongnam Song*, Keri Kim*",
+    venue: "IEEE Access, 13, pp. 217437–217451",
+    year: 2025,
+    links: [{ label: "Paper", url: "https://doi.org/10.1109/access.2025.3648343" }],
+    note: "*Co-corresponding authors"
+  },
+  {
+    id: 236,
+    title: "Miniaturized Hyper-Redundant Manipulator Using Multi-Cable for Minimally Invasive Surgery",
+    authors: "Jaehyung Yoo, Daeyun Jang, Chunwoo Kim, Seungbeum Suh, Jeongryul Kim*",
+    venue: "IEEE Access, 13, pp. 200642–200655",
+    year: 2025,
+    links: [{ label: "Paper", url: "https://doi.org/10.1109/access.2025.3635108" }],
+    note: "*Corresponding author"
+  },
+  {
+    id: 237,
+    title: "DNN-Based Force Estimation in Hyper-Redundant Manipulators",
+    authors: "Sunwoong Choi, Yonghwan Moon, Jeongryul Kim*, Keri Kim*",
+    venue: "International Journal of Precision Engineering and Manufacturing, 25(10), pp. 2111–2123",
+    year: 2024,
+    links: [{ label: "Paper", url: "https://doi.org/10.1007/s12541-024-01030-7" }],
+    note: "*Co-corresponding authors · Best Paper Award"
+  },
+  {
+    id: 238,
+    title: "Deep Neural Network-Based Visual Feedback System for Nasopharyngeal Swab Sampling",
+    authors: "Suhun Jung, Yonghwan Moon, Jeongryul Kim*, Keri Kim*",
+    venue: "Sensors, 23(20), 8443",
+    year: 2023,
+    links: [{ label: "Paper", url: "https://doi.org/10.3390/s23208443" }],
+    note: "*Co-corresponding authors"
+  },
+  {
+    id: 239,
+    title: "A Novel Arthroscopic Pre-Curved Cannula with Both Flexibility and High Stiffness",
+    authors: "Chulmin Park, Jeongryul Kim*, Yonghwan Moon, Keri Kim*",
+    venue: "The International Journal of Medical Robotics and Computer Assisted Surgery, 18(2)",
+    year: 2022,
+    links: [{ label: "Paper", url: "https://doi.org/10.1002/rcs.2360" }],
+    note: "*Co-corresponding authors"
+  },
+  {
+    id: 240,
+    title: "Hyper-Redundant Manipulator Capable of Adjusting Its Non-Uniform Curvature with Discrete Stiffness Distribution",
+    authors: "Seong-il Kwon, Jeongryul Kim*, Yonghwan Moon, Keri Kim*",
+    venue: "Applied Sciences, 12(1), 482",
+    year: 2022,
+    links: [{ label: "Paper", url: "https://doi.org/10.3390/app12010482" }],
+    note: "*Co-corresponding authors"
+  },
+  {
+    id: 241,
+    title: "Cable-Movable Rolling Joint to Expand Workspace Under High External Load in a Hyper-Redundant Manipulator",
+    authors: "Jeongryul Kim, Seong-il Kwon, Yonghwan Moon, Keri Kim",
+    venue: "IEEE/ASME Transactions on Mechatronics (T-Mech), 27(1)",
+    year: 2022,
+    links: [{ label: "Paper", url: "https://doi.org/10.1109/tmech.2021.3067335" }]
+  },
+  {
+    id: 242,
+    title: "A Hand-Held Non-Robotic Surgical Device to Compensate for Wire Length in Unpredicted Paths",
+    authors: "Jeongryul Kim, Seong-il Kwon, Yonghwan Moon, Keri Kim",
+    venue: "IEEE Access, 9",
+    year: 2021,
+    links: [{ label: "Paper", url: "https://doi.org/10.1109/access.2021.3073139" }]
+  },
+  {
+    id: 243,
+    title: "An Active Endoscope with Small Sweep Volume that Preserves Image Orientation for Arthroscopic Surgery",
+    authors: "Geunwoong Ryu, Jeongryul Kim*, Chulmin Park, Keri Kim*",
+    venue: "The International Journal of Medical Robotics and Computer Assisted Surgery, 17(1), pp. 1–9",
+    year: 2021,
+    links: [{ label: "Paper", url: "https://doi.org/10.1002/rcs.2183" }],
+    note: "*Co-corresponding authors"
+  },
+  {
+    id: 244,
+    title: "Effects of Body Movement on Yaw Motion in Bipedal Running Lizard by Dynamic Simulation",
+    authors: "Jeongryul Kim, Hongmin Kim, Jaeheung Park, Hwa Soo Kim, TaeWon Seo",
+    venue: "PLOS ONE, 15(12), e0243798",
+    year: 2020,
+    links: [{ label: "Paper", url: "https://doi.org/10.1371/journal.pone.0243798" }]
+  },
+  {
+    id: 245,
+    title: "Novel Block Mechanism for Rolling Joints in Minimally Invasive Surgery",
+    authors: "Jeongryul Kim, Seong-il Kwon, Keri Kim",
+    venue: "Mechanism and Machine Theory (MMT), 147, 103774",
+    year: 2020,
+    links: [{ label: "Paper", url: "https://doi.org/10.1016/j.mechmachtheory.2019.103774" }]
+  },
+  {
+    id: 246,
+    title: "A New Lizard-Inspired Robot with S-Shaped Lateral Body Motions",
+    authors: "Jeongryul Kim, Hongmin Kim, Youngsoo Kim, Jaeheung Park, TaeWon Seo, Hwa Soo Kim, Jongwon Kim",
+    venue: "IEEE/ASME Transactions on Mechatronics (T-Mech), 25(1), pp. 130–141",
+    year: 2019,
+    links: [{ label: "Paper", url: "https://doi.org/10.1109/tmech.2019.2953598" }]
+  },
+  {
+    id: 247,
+    title: "Design of a Slider-Crank Leg Mechanism for Mobile Hopping Robotic Platforms",
+    authors: "Doyoung Chang, Jeongryul Kim, Dongkyu Choi, Kyu-Jin Cho, TaeWon Seo, Jongwon Kim",
+    venue: "Journal of Mechanical Science and Technology (JMST), 27(1), pp. 207–214",
+    year: 2013,
+    links: [{ label: "Paper", url: "https://doi.org/10.1007/s12206-012-1207-8" }],
+    note: "Co-first author (Jeongryul Kim)"
+  },
+  {
+    id: 248,
+    title: "Development of a Cable-Driven Growing Sling to Assist Patient Transfer",
+    authors: "MyungJoong Lee, Yonghwan Moon, Jeongryul Kim, Seungjun Lee, Keri Kim, HyunKi In",
+    venue: "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+    year: 2022,
+    links: [{ label: "Paper", url: "https://doi.org/10.1109/iros47612.2022.9981770" }]
+  },
+  {
+    id: 249,
+    title: "An Estimation Model of Nasopharyngeal Specimen Collection Path for Non-face-to-face Automatic Sampling Robot",
+    authors: "Yonghwan Moon, Jihoon Kim, Suhun Jung, Sang Kyung Kim, Jeongryul Kim, Keri Kim",
+    venue: "International Conference on Control, Automation and Systems (ICCAS)",
+    year: 2022,
+    links: [{ label: "Paper", url: "https://doi.org/10.23919/iccas55662.2022.10003906" }]
+  },
+  {
+    id: 250,
+    title: "A Hand-held Non-Robotic Controller of a Manipulator with Cable Guide for Minimally Invasive Surgery",
+    authors: "Yonghyeok Kim, Jeongryul Kim, Yonghwan Moon, Keri Kim",
+    venue: "International Conference on Ubiquitous Robots (UR)",
+    year: 2021,
+    links: [{ label: "Paper", url: "https://doi.org/10.1109/ur52253.2021.9494645" }]
+  },
+  {
+    id: 251,
+    title: "Development of a Pneumatically Driven Growing Sling to Assist Patient Transfer",
+    authors: "Jonggyu Choi, Seungjun Lee, Jeongryul Kim, MyungJoong Lee, Keri Kim, HyunKi In",
+    venue: "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+    year: 2020,
+    links: [{ label: "Paper", url: "https://doi.org/10.1109/iros45743.2020.9341706" }]
+  },
+  {
+    id: 252,
+    title: "Accurate Estimation of the Position and Shape of the Rolling Joint in Hyper-Redundant Manipulators",
+    authors: "Jeongryul Kim, Yonghwan Moon, Seong-il Kwon, Keri Kim",
+    venue: "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+    year: 2020,
+    links: [{ label: "Paper", url: "https://doi.org/10.1109/iros45743.2020.9341090" }]
+  },
+  {
+    id: 253,
+    title: "Active Endoscope Preserving Image Orientation for Endonasal Skull Base Surgery",
+    authors: "Geunwoong Ryu, Chulmin Park, Jeongryul Kim, Keri Kim",
+    venue: "Annual International Conference of the IEEE Engineering in Medicine and Biology Society (EMBC)",
+    year: 2020,
+    links: [{ label: "Paper", url: "https://doi.org/10.1109/embc44109.2020.9175487" }]
+  },
+  {
+    id: 254,
+    title: "Design of Lizard-Inspired Robot with Lateral Body Motion",
+    authors: "Jeongryul Kim, Hongmin Kim, Youngsoo Kim, Hwa Soo Kim, Jongwon Kim",
+    venue: "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+    year: 2018,
+    links: [{ label: "Paper", url: "https://doi.org/10.1109/iros.2018.8594086" }]
+  },
+  {
+    id: 255,
+    title: "Rocker-Pillar: Design of the Rough Terrain Mobile Robot Platform with Caterpillar Tracks and Rocker Bogie Mechanism",
+    authors: "Dongkyu Choi, Jeongryul Kim, Sunme Cho, Seungmin Jung, Jongwon Kim",
+    venue: "IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)",
+    year: 2012,
+    links: [{ label: "Paper", url: "https://doi.org/10.1109/iros.2012.6385796" }]
   }
 ];

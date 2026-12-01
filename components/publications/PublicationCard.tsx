@@ -72,6 +72,9 @@ function PublicationItem({ publication }: { publication: Publication }) {
             <span className="font-medium">{publication.venue}</span> ({publication.year})
           </span>
         </div>
+        {publication.note && (
+          <p className="text-xs text-muted-foreground mb-2">{publication.note}</p>
+        )}
         <div className="flex flex-wrap gap-x-4 gap-y-1 text-sm text-muted-foreground">
           {publication.links.map((link) => (
             <a

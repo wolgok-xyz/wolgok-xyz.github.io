@@ -3,7 +3,7 @@
 import { motion } from 'framer-motion';
 import Image from 'next/image';
 import Link from 'next/link';
-import { GraduationCap, Lightbulb, Building, Trophy, Globe } from 'lucide-react';
+import { GraduationCap, Lightbulb, Building, Trophy, Globe, Youtube } from 'lucide-react';
 import { cn } from '@/lib/utils';
 import { peopleData, type Person } from '@/data/people';
 
@@ -34,18 +34,31 @@ function PeopleCard({ item, index }: PeopleCardProps) {
               />
             </div>
             
-            {/* Homepage Link */}
-            {item.homepage && (
-              <div className="flex justify-center mt-3">
-                <Link
-                  href={item.homepage}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex items-center text-sm text-muted-foreground hover:text-primary transition-colors"
-                >
-                  <Globe className="w-4 h-4 mr-2 flex-shrink-0" />
-                  {item.homepage.replace(/^https?:\/\//, '')}
-                </Link>
+            {/* Homepage / YouTube Links */}
+            {(item.homepage || item.youtube) && (
+              <div className="flex flex-col items-center gap-1 mt-3">
+                {item.homepage && (
+                  <Link
+                    href={item.homepage}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex max-w-full items-center text-sm text-muted-foreground hover:text-primary transition-colors"
+                  >
+                    <Globe className="w-4 h-4 mr-2 flex-shrink-0" />
+                    <span className="truncate">{item.homepage.replace(/^https?:\/\//, '').replace(/\/home\/?$/, '')}</span>
+                  </Link>
+                )}
+                {item.youtube && (
+                  <Link
+                    href={item.youtube}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex items-center text-sm text-muted-foreground hover:text-primary transition-colors"
+                  >
+                    <Youtube className="w-4 h-4 mr-2 flex-shrink-0" />
+                    YouTube
+                  </Link>
+                )}
               </div>
             )}
           </div>

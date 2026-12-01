@@ -8,6 +8,7 @@ export interface Person {
   achievements: string[];
   image: string;
   homepage?: string;
+  youtube?: string;
   // Other spellings of the name used in publication author lists
   // (spacing, hyphens and case are already ignored when matching).
   aliases?: string[];
@@ -72,7 +73,9 @@ export const peopleData: Person[] = [
       'Surgical Robot System',
       'Robot Gripper Development'
     ],
-    image: '/images/people/jrkim.jpg'
+    image: '/images/people/jrkim.jpg',
+    homepage: 'https://sites.google.com/view/kist-corelab/home',
+    youtube: 'https://www.youtube.com/@CORELab-c3z'
   },
   {
     id: 6,
