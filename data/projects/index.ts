@@ -3,6 +3,35 @@ export type { Project };
 
 export const projectsData: Project[] = [
   {
+    id: 4,
+    title: "Development of On-Device VLA-Based Real-Time Action Intelligence Technology for Task Execution of Autonomous Agents",
+    description: "Research on on-device vision-language-action models that let humanoid robots learn tasks from human demonstration videos and carry them out safely at real industrial sites.",
+    imageUrl: "/images/projects/pvla_key.jpg",
+    agency: "IITP",
+    period: "2026.04 - 2029.12",
+    organizations: ["KIST", "Korea Univ", "POSCO Holdings"],
+    link: "/projects/4",
+    details: {
+      budget: "KRW",
+      content: [
+        {
+          title: "Research Objectives",
+          description: "This research aims to develop a lightweight on-device P-VLA (Physical Vision-Language-Action) model based on a Mixture-of-Experts (MoE) architecture. Using a unified human-humanoid representation that includes physical properties, the robot learns task behaviors from videos of human workers. Through real-time hierarchical reasoning and control, it perceives its surroundings and sudden hazards, responds to them, and performs tasks safely according to the task specification. The model will be validated in industrial environments where humans and humanoids work side by side.",
+          imageUrl: "/images/projects/pvla_obj.jpg",
+        },
+        {
+          title: "Key Research Areas",
+          description: "1. On-device P-VLA intelligence: a quad-modal (vision, touch, dynamics, environment) UV-map encoder and an MoE architecture that minimizes active parameters, so that a 30B-scale P-VLA model runs in real time (50 ms) on a Korean NPU\n2. Heterogeneous computing framework: a Task Compiler that turns complex natural-language instructions into unit robot actions, and an on-device runtime that automatically pipelines workloads between CPU and NPU\n3. Hybrid whole-body control and safety: combining the stability of model-based control (MPC) with the robustness of learning-based control (RL), with an OS-level safety layer that detects and avoids sudden hazards within 0.05 s and recovers from falls\n4. Industrial field validation: a new physical-property-tagged dataset built from videos of skilled workers, and hybrid control for handling non-rigid objects, demonstrated at a POSCO site",
+          imageUrl: "/images/projects/pvla_key.jpg",
+        },
+        {
+          title: "Expected Impact",
+          description: "This research will secure original P-VLA technology for fully autonomous robot actions that keep working even when communication is lost, optimized for Korean NPUs. It will raise productivity by automating unstructured processes that are hard to automate today, and reduce dependence on foreign technology. By having robots take over dangerous, heavy work, it will help prevent industrial accidents, ease labor shortages, and preserve the know-how of skilled workers. We also plan to release the VLA model as open source and share data to lower the barrier to robotics research in Korea."
+        }
+      ]
+    }
+  },
+  {
     id: 3,
     title: "Development of Self-Evolutionary Embodied AGI Platform through Real-World Experience",
     description: "Research on developing artificial general intelligence through embodied interaction with the physical world.",
@@ -41,7 +70,7 @@ export const projectsData: Project[] = [
     organizations: ["KIST", "Korea Univ"],
     link: "/projects/2",
     details: {
-      budget: "0 KRW",
+      budget: "KRW",
       content: [
         {
           title: "Research Objectives",
@@ -70,7 +99,7 @@ export const projectsData: Project[] = [
     organizations: ["KIST", "Postech", "Hanyang Univ", "Illuni"],
     link: "/projects/1",
     details: {
-      budget: "0 KRW",
+      budget: "KRW",
       content: [
         {
           title: "Research Objectives",

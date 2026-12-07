@@ -61,7 +61,7 @@ export function ProjectDetail({ project }: ProjectDetailProps) {
             {item.icon}
             <div className="min-w-0">
               <p className="text-sm text-gray-500">{item.label}</p>
-              <p className="font-medium truncate">{item.value}</p>
+              <p className="font-medium">{item.value}</p>
             </div>
           </motion.div>
         ))}
