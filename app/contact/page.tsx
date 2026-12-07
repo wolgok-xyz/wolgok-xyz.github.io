@@ -8,7 +8,7 @@ import { contactInfo } from '@/lib/constants';
 import { motion } from 'framer-motion';
 
 export const metadata: Metadata = {
-	title: 'About | KIST Embodied AGI',
+	title: 'Contact | KIST Embodied AGI Research Group',
 	description: 'Discover our pioneering research in embodied artificial general intelligence and human-robot interaction at KIST.',
 };
 

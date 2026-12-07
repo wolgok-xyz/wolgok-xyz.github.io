@@ -4,7 +4,7 @@ import PageHeader from '@/components/common/PageHeader';
 import ProjectCards from '@/components/projects/ProjectCard';
 
 export const metadata: Metadata = {
-	title: 'About | KIST Embodied AGI',
+	title: 'Projects | KIST Embodied AGI Research Group',
 	description: 'Discover our pioneering research in embodied artificial general intelligence and human-robot interaction at KIST.',
 };
 
@@ -14,7 +14,7 @@ export default function ProjectsPage() {
 			<SectionContainer>
 				<PageHeader
 					title="Recent Research Projects"
-					description="Explore my laboratory work and research projects in the field of chemistry."
+					description="Explore our research projects on embodied artificial general intelligence and human-robot interaction."
 				/>
 
 				<ProjectCards />

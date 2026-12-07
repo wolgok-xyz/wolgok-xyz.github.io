@@ -4,7 +4,7 @@ import SectionContainer from '@/components/common/SectionContainer';
 import PageHeader from '@/components/common/PageHeader';
 
 export const metadata: Metadata = {
-  title: 'About | KIST Embodied AGI',
+  title: 'About | KIST Embodied AGI Research Group',
   description: 'Discover our pioneering research in embodied artificial general intelligence and human-robot interaction at KIST.',
 };
 
